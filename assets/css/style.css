@@ -1,0 +1,7 @@
+body{font-family:Arial, sans-serif;margin:20px}
+header{display:flex;justify-content:space-between;align-items:center}
+nav a{margin-right:10px}
+.error{color:red}
+.success{color:green}
+table{border-collapse:collapse;width:100%}
+table td, table th{padding:8px;border:1px solid #ddd}
